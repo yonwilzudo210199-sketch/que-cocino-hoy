@@ -565,6 +565,9 @@ export default function App() {
             generales y no reemplazan la guía de un profesional si tienes alergias o una condición
             de salud.
           </p>
+          <p className="mt-3 text-xs font-medium text-neutral-500">
+          Creado por yonwiz • © 2026
+        </p>
         </footer>
       </main>
     </div>
