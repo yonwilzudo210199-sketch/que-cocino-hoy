@@ -1,0 +1,6 @@
+{
+  "name": "Qué cocino hoy",
+  "description": "Escribe tres ingredientes que tengas en la nevera y encuentra recetas rápidas en hasta 45 minutos con costo aproximado en pesos colombianos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
